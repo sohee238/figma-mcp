@@ -1,0 +1,19 @@
+{
+  "name": "figma-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Figma API integration with Claude",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "figma-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "keywords": ["figma", "mcp", "claude", "model-context-protocol"],
+  "license": "MIT"
+}
